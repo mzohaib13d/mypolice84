@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      // @/lib/utils کو src/lib/utils کے ساتھ Map کرتا ہے
+      "@/lib/*": ["src/lib/*"], 
+      // @/components کو src/components کے ساتھ Map کرتا ہے
+      "@/components/*": ["src/components/*"]
+    }
+  }
+}
